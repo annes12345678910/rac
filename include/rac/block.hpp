@@ -3,14 +3,15 @@
 
 struct BlockType {
     ModelResource modelresource;
+    TextureResource textureresource;
     BoundingBox box;
 };
 
 struct Block
 {
     BlockType* type;
-    int x;
-    int y;
-    int z;
+    int x = 0;
+    int y = 0;
+    int z = 0;
     void draw();
 };

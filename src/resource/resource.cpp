@@ -3,12 +3,9 @@
 const char* path;
 
 char* ResourceNameToPath(const char* name) {
-    char* e[] = {
-        (char*)path,
-        (char*)name
-    };
 
-    return TextJoin(e, 2, "");
+    TraceLog(LOG_INFO, TextFormat("%s", path));
+    return (char*)TextFormat("%sassets/%s", path, name);
 }
 
 void InitPath() {

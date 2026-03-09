@@ -3,6 +3,7 @@
 struct GenericBlock : BlockType
 {
     GenericBlock() {
-        this->modelresource.name = "model/block";
+        this->modelresource.name = "model/block.glb";
+        this->textureresource.name = "texture/block.png";
     }
 };

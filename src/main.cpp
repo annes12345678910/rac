@@ -2,13 +2,23 @@
 
 #include <rac/settings.hpp>
 #include <rac/player.hpp>
+#include <rac/blocks.hpp>
 
 int winw;
 int winh;
 
+GenericBlock genericBlock;
+
+Block ablock = {
+    .type = &genericBlock,
+};
+
 int main() {
+    InitPath();
     SetConfigFlags(FLAG_WINDOW_RESIZABLE);
     InitWindow(800, 600, "Rac");
+    ablock.type->modelresource.load();
+    ablock.type->textureresource.load();
     InitAudioDevice();
 
     while (!WindowShouldClose())
@@ -26,6 +36,7 @@ int main() {
         BeginMode3D(camera);
 
         DrawGrid(100, 1);
+        ablock.draw();
 
         EndMode3D();
 
