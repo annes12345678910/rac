@@ -1,8 +1,8 @@
 #include <raylib/raylib.h>
 
-long playerx;
-long playerz;
-long playery;
+float playerx;
+float playerz;
+float playery;
 
 int health;
 

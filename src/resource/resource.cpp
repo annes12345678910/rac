@@ -18,3 +18,7 @@ void InitPath() {
 void ModelResource::load() {
     model = LoadModel(ResourceNameToPath(name));
 }
+
+void TextureResource::load() {
+    tex = LoadTexture(ResourceNameToPath(name));
+}

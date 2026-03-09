@@ -1,8 +1,8 @@
 #include <raylib/raylib.h>
 
-extern long playerx;
-extern long playerz;
-extern long playery;
+extern float playerx;
+extern float playerz;
+extern float playery;
 
 extern int health;
 

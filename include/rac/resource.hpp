@@ -12,3 +12,11 @@ struct ModelResource
 
     void load();
 };
+
+struct TextureResource
+{
+    const char* name;
+    Texture2D tex;
+
+    void load();
+};
