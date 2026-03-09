@@ -28,7 +28,10 @@ int main() {
         winw = GetScreenWidth();
         winh = GetScreenHeight();
 
-        SetMousePosition(winw / 2, winh / 2);
+        if (!IsKeyDown(KEY_M))
+        {
+            SetMousePosition(winw / 2, winh / 2);
+        }
 
         BeginDrawing();
         ClearBackground(RAYWHITE);
